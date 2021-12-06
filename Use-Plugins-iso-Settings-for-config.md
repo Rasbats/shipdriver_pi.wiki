@@ -7,3 +7,4 @@ if (pConf->HasGroup(_T("/Settings/ShipDriver_pi"))) {
     pConf->DeleteGroup(_T("/Settings/ShipDriver_pi"));
 }
 
+PlugIns (Capital I) !!!!!!!
